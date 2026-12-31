@@ -11,6 +11,10 @@ This repository provides the full TriadGRN model and evaluation workflow for
 overall prediction and top-ranked interaction evaluation (Section 4.2).
 It does not contain implementations of baseline methods.
 
+## Framework Overview
+
+![TriadGRN Framework](framework.png)
+
 ## Installation
 
 Use Python 3.10 or later. From the repository root:
