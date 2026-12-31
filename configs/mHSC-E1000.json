@@ -1,0 +1,55 @@
+{
+  "dataset": "mHSC-E1000",
+  "samples": [
+    "sample1",
+    "sample2",
+    "sample3",
+    "sample4",
+    "sample5"
+  ],
+  "candidates": [
+    {
+      "k_target": 8,
+      "k_tf": 2,
+      "lr": 5e-05
+    },
+    {
+      "k_target": 8,
+      "k_tf": 8,
+      "lr": 5e-05
+    },
+    {
+      "k_target": 32,
+      "k_tf": 2,
+      "lr": 5e-05
+    },
+    {
+      "k_target": 32,
+      "k_tf": 8,
+      "lr": 5e-05
+    },
+    {
+      "k_target": 8,
+      "k_tf": 2,
+      "lr": 0.0001
+    },
+    {
+      "k_target": 8,
+      "k_tf": 8,
+      "lr": 0.0001
+    },
+    {
+      "k_target": 32,
+      "k_tf": 2,
+      "lr": 0.0001
+    },
+    {
+      "k_target": 32,
+      "k_tf": 8,
+      "lr": 0.0001
+    }
+  ],
+  "seed": 42,
+  "epochs": 60,
+  "patience": 15
+}

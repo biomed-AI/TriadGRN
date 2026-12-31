@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the software version and record the commit used in your analysis."
+type: software
+title: "TriadGRN: Direction-Aware Triadic Edge Reasoning for Gene Regulatory Network Inference"
+authors:
+  - name: "TriadGRN contributors"
+version: "0.1.0"
+keywords:
+  - gene regulatory networks
+  - link prediction
+  - single-cell RNA sequencing
